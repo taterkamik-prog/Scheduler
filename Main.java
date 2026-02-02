@@ -1,15 +1,15 @@
 
 // Main.java
 // ============================================================
-// Unit Scheduler (Console App)
+// Unit Scheduler
 // ============================================================
 // Purpose:
 // - Manage Wing/Group/Squadron/Section structure
 // - Manage Employees (including rater/ratee and section memberships)
 // - Manage Section-specific Additional Duties (with required counts)
 // - Create Shift Templates and generate repeating shift schedules:
-//    * Weekly weekday ranges (e.g., Monday -> Friday)
-//    * Rotation teams (e.g., Red/White/Blue 6-day rotation, 2 days each)
+//    - Weekly weekday ranges (Monday -> Friday)
+//    - Rotation teams (Red/White/Blue 6-day rotation, 2 days each)
 // - Create non-shift events (appointments, training, TDY, leave, etc.)
 // - Views: Daily / Weekly / Monthly calendar + hourly employee view
 // - Availability dashboard and duty assignment reports
@@ -18,7 +18,7 @@
 // - Shift blocks are stored as events of type SHIFT.
 // - Non-shift events do not conflict with SHIFT blocks.
 // - Non-shift events ARE checked for overlap against other non-shift events.
-// - Some overlaps are "hard conflicts" and cannot be saved (e.g., Leave vs TDY).
+// - Some overlaps are "hard conflicts" and cannot be saved (Leave vs TDY).
 // - Events are also checked against shift hours to warn if outside duty time.
 // - All menus allow backing out by entering: b
 //
